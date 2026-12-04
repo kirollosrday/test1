@@ -1,5 +1,5 @@
 void main(){
 double ssalary =558.2;
-int sa =ssalary;
+var sa =ssalary;
 print(sa);
 }
